@@ -1,0 +1,26 @@
+{
+  "name": "Fußball Spielbericht MVP",
+  "short_name": "Spielbericht",
+  "description": "Offline-fähige Fußball-Spielbericht-App mit Timer, Kader, Ereignissen, PDF/JSON/TXT und Sprachsteuerung.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f4f6",
+  "theme_color": "#d1007a",
+  "lang": "de-DE",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
